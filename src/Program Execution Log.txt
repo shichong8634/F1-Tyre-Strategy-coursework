@@ -1,0 +1,211 @@
+"C:\Users\USER\Desktop\Numerical Optimisation\.venv\Scripts\python.exe" "C:\Users\USER\Desktop\Numerical Optimisation\src\F1_Assignment.py" 
+========== Task 1 Tests ==========
+Total time: 4625.827245509722
+Lap 1: 88.3
+Lap 10: 88.29805612182449
+Lap 20: 88.38895762206948
+Lap 30: 87.35898407113628
+Lap 40: 87.89232964945535
+Lap 52: 87.17974001656006
+Task 1 tests passed!
+Before:
+Compound.SOFT
+Compound.HARD
+After:
+Compound.HARD
+Compound.HARD
+Before: [22, 44]
+After: [23, 44]
+Energy: 4626.943524743462
+Before:
+Tyres: [<Compound.HARD: 2>, <Compound.HARD: 2>]
+Laps: [23, 44]
+After:
+Tyres: [<Compound.HARD: 2>, <Compound.HARD: 2>]
+Laps: [23, 44]
+Initial energy: 4626.943524743462
+New energy: 4627.428281512224
+========== Task 2 Function Tests ==========
+Task 2 function tests completed!
+========== Task 2 Optimisation ==========
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+     2.50000      10000.00   100.00%     0.00%     0:00:01     0:00:00
+==== Strategy  0 ====
+Race time: 4612.437107215572
+Initial Tyre: Medium
+Stop 1 Lap: 20
+Change to Tyre: Soft
+Stop 2 Lap: 36
+Change to Tyre: Soft
+==== Strategy  1 ====
+Race time: 4605.442304983807
+Initial Tyre: Medium
+Stop 1 Lap: 22
+Change to Tyre: Hard
+==== Strategy  2 ====
+Race time: 4604.206388641658
+Initial Tyre: Hard
+Stop 1 Lap: 33
+Change to Tyre: Soft
+==== Strategy  3 ====
+Race time: 4612.728589121566
+Initial Tyre: Soft
+Stop 1 Lap: 15
+Change to Tyre: Medium
+Stop 2 Lap: 35
+Change to Tyre: Soft
+==== Strategy  4 ====
+Race time: 4613.358751415734
+Initial Tyre: Medium
+Stop 1 Lap: 22
+Change to Tyre: Soft
+Stop 2 Lap: 39
+Change to Tyre: Soft
+==== Strategy  5 ====
+Race time: 4616.354110983617
+Initial Tyre: Hard
+Stop 1 Lap: 21
+Change to Tyre: Soft
+Stop 2 Lap: 36
+Change to Tyre: Soft
+========== Task 3 Genetic Algorithm ==========
+========== Genetic Algorithm Results ==========
+
+==== Strategy  0 ====
+Race time: 4612.437107215572
+Initial Tyre: Medium
+Stop 1 Lap: 20
+Change to Tyre: Soft
+Stop 2 Lap: 36
+Change to Tyre: Soft
+==== Strategy  1 ====
+Race time: 4605.442304983807
+Initial Tyre: Medium
+Stop 1 Lap: 22
+Change to Tyre: Hard
+==== Strategy  2 ====
+Race time: 4604.206388641658
+Initial Tyre: Hard
+Stop 1 Lap: 33
+Change to Tyre: Soft
+==== Strategy  3 ====
+Race time: 4613.024771670508
+Initial Tyre: Soft
+Stop 1 Lap: 16
+Change to Tyre: Medium
+Stop 2 Lap: 37
+Change to Tyre: Soft
+==== Strategy  4 ====
+Race time: 4613.632153064999
+Initial Tyre: Medium
+Stop 1 Lap: 17
+Change to Tyre: Soft
+Stop 2 Lap: 32
+Change to Tyre: Soft
+==== Strategy  5 ====
+Race time: 4616.354110983617
+Initial Tyre: Hard
+Stop 1 Lap: 21
+Change to Tyre: Soft
+Stop 2 Lap: 36
+Change to Tyre: Soft
+========== Task 5 Simulated Annealing ==========
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+ Temperature        Energy    Accept   Improve     Elapsed   Remaining
+     2.50000      10000.00   100.00%     0.00%     0:00:01     0:00:00
+==== Strategy  0 ====
+Race time: 4605.4606911214405
+Initial Tyre: Soft
+Stop 1 Lap: 16
+Change to Tyre: Hard
+==== Strategy  1 ====
+Race time: 4605.442304983807
+Initial Tyre: Medium
+Stop 1 Lap: 22
+Change to Tyre: Hard
+==== Strategy  2 ====
+Race time: 4604.206388641658
+Initial Tyre: Hard
+Stop 1 Lap: 33
+Change to Tyre: Soft
+==== Strategy  3 ====
+Race time: 4612.728589121566
+Initial Tyre: Soft
+Stop 1 Lap: 15
+Change to Tyre: Medium
+Stop 2 Lap: 35
+Change to Tyre: Soft
+==== Strategy  4 ====
+Race time: 4612.437107215572
+Initial Tyre: Medium
+Stop 1 Lap: 20
+Change to Tyre: Soft
+Stop 2 Lap: 36
+Change to Tyre: Soft
+==== Strategy  5 ====
+Race time: 4616.354110983617
+Initial Tyre: Hard
+Stop 1 Lap: 21
+Change to Tyre: Soft
+Stop 2 Lap: 36
+Change to Tyre: Soft
+========== Task 5 Genetic Algorithm ==========
+
+==== Strategy  0 ====
+Race time: 4605.4606911214405
+Initial Tyre: Soft
+Stop 1 Lap: 16
+Change to Tyre: Hard
+==== Strategy  1 ====
+Race time: 4605.442304983807
+Initial Tyre: Medium
+Stop 1 Lap: 22
+Change to Tyre: Hard
+==== Strategy  2 ====
+Race time: 4604.206388641658
+Initial Tyre: Hard
+Stop 1 Lap: 33
+Change to Tyre: Soft
+==== Strategy  3 ====
+Race time: 4612.766249020374
+Initial Tyre: Soft
+Stop 1 Lap: 14
+Change to Tyre: Medium
+Stop 2 Lap: 35
+Change to Tyre: Soft
+==== Strategy  4 ====
+Race time: 4612.682096230527
+Initial Tyre: Medium
+Stop 1 Lap: 20
+Change to Tyre: Soft
+Stop 2 Lap: 37
+Change to Tyre: Soft
+==== Strategy  5 ====
+Race time: 4616.694563231401
+Initial Tyre: Hard
+Stop 1 Lap: 23
+Change to Tyre: Soft
+Stop 2 Lap: 37
+Change to Tyre: Soft
+========== Task 6: One-Stop Strategy ==========
+Best time: 4604.206388641658
+Initial tyre: HARD
+Pit stop lap: 33
+Change to tyre: SOFT
+Target not achieved!
+
+Process finished with exit code 0
